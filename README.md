@@ -19,6 +19,10 @@
 
 ![项目全屏运行模式](docs/images/project-runtime.jpg)
 
+### 操作演示
+
+![蓝牙调试助手操作演示](docs/images/app-demo.gif)
+
 ## 功能
 
 - 同时扫描 Classic 与 BLE 设备，并按设备类型自动选择连接方式
