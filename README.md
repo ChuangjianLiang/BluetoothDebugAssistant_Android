@@ -62,13 +62,11 @@ Windows：
 gradlew.bat testDebugUnitTest lintRelease assembleRelease
 ```
 
-Android SDK 路径由 Android Studio 或本机未提交的 `local.properties` 提供。普通开发者可以直接构建并安装 Debug APK；如需签名 Release，请复制 `keystore.properties.example` 为 `keystore.properties`，填写自己的相对或绝对密钥路径。密钥及密码文件均已被 `.gitignore` 排除。
 
 当前版本为 1.1.5。正式安装包通过 [GitHub Releases](https://github.com/ChuangjianLiang/BluetoothDebugAssistant_Android/releases) 分发，APK 不纳入源码提交。请在对应版本的 **Assets** 中下载 `BluetoothDebugAssistant.apk`；`Source code` 压缩包是源码，不是安装包。
 
 Fake Bluetooth 控制器仅用于自动化测试和本地开发，不再发布单独的演示 APK。
 
-项目维护者必须长期安全备份正式签名密钥；丢失密钥后将无法用新版本覆盖安装已有 App。
 
 ## 手机安装
 
